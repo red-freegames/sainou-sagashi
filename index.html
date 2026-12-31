@@ -2165,7 +2165,7 @@ function finishBattle(){
 }
 function shareBoss(){
   const b = bossState, job = S.jobObj ? S.jobObj.name : "";
-  const text = "『才能探し』を" + (b && b.hard ? "完全制覇" : "制覇") + "した" + (b && b.grade ? "（ランク" + b.grade + "）" : "") + "\nLv" + (S.finalLv || 0) + "・【" + job + "】\n必殺技は《" + ((ULT[job] || ULT["勇者"]).name) + "》\n#才能探し\n" + location.href;
+  const text = "『才能探し』を" + (b && b.hard ? "完全制覇" : "制覇") + "した" + (b && b.grade ? "（ランク" + b.grade + "）" : "") + "\nLv" + (S.finalLv || 0) + "・【" + job + "】\n必殺技は《" + ((ULT[job] || ULT["勇者"]).name) + "》\n#才能探し #REDFREEGAMES\n" + location.href;
   window.open("https://twitter.com/intent/tweet?text=" + encodeURIComponent(text), "_blank");
 }
 $("btnBossShare").onclick = shareBoss;
@@ -2175,7 +2175,7 @@ $("btnBossEnd").onclick = ()=>{ show("scr-result"); refreshBossArea(); };
 /* ================= SHARE ================= */
 $("btnTweet").onclick = ()=>{
   const jobName = S.jobObj ? S.jobObj.name : "";
-  const text = "『才能探し』で私のステータスが判明！\nジョブは【" + jobName + "】 Lv." + (S.finalLv||"") + "\n二つ名は『" + (S.finalTitle||"") + "』" + (S.bossResult === "win" ? "。さらに「" + (S.bossHard ? "完全制覇" : "制覇") + "」しました！" : "") + "\nあなたのセンスは何点？ #才能探し";
+  const text = "『才能探し』で私のステータスが判明！\nジョブは【" + jobName + "】 Lv." + (S.finalLv||"") + "\n二つ名は『" + (S.finalTitle||"") + "』" + (S.bossResult === "win" ? "。さらに「" + (S.bossHard ? "完全制覇" : "制覇") + "」しました！" : "") + "\nあなたのセンスは何点？ #才能探し #REDFREEGAMES";
   window.open("https://twitter.com/intent/tweet?text=" + encodeURIComponent(text) + "&url=" + encodeURIComponent(location.href), "_blank");
 };
 $("btnSaveImg").onclick = ()=>{
